@@ -1,0 +1,39 @@
+{
+  "scenes": {
+    "group_tool": {
+      "enabled": false,
+      "mode": "bypass"
+    },
+    "public_comment": {
+      "enabled": true,
+      "mode": "best_of_2",
+      "temperatures": [0.7, 0.95],
+      "windowSize": 12,
+      "slopThreshold": 3.5,
+      "stripMarkdownInChat": true,
+      "allowRegenerate": true
+    },
+    "private_chat": {
+      "enabled": true,
+      "mode": "single",
+      "temperatures": [0.8],
+      "windowSize": 3,
+      "slopThreshold": 4.0,
+      "stripMarkdownInChat": true,
+      "allowRegenerate": true
+    }
+  },
+  "actionPool": [
+    { "id": "detail", "label": "接细节", "instruction": "只抓对方内容里的一个具体细节接话，顺着往下聊，不总结全文。" },
+    { "id": "question", "label": "反问", "instruction": "针对内容里最有意思或最可疑的一点随口反问一句，点到为止。" },
+    { "id": "roast", "label": "吐槽", "instruction": "用熟人聊天的口吻轻轻吐槽其中一个具体槽点，不讲大道理。" },
+    { "id": "add_info", "label": "补信息", "instruction": "补充一个与当前话题直接相关的小事实、经历或具体看法，直接说正文。" },
+    { "id": "short_direct", "label": "自然短答", "instruction": "围绕对方说的具体内容简短直接回应，紧扣实词，不端架子。" },
+    { "id": "natural_stop", "label": "自然落句不追问", "instruction": "说完自己的反应或想法就自然收住，用陈述句结束，不在最后抛问题采访对方。" },
+    { "id": "picky_focus", "label": "挑食接话", "instruction": "对方说了好几件事时，只挑最勾起你兴趣的那一件回应，其余自然略过。" },
+    { "id": "take_a_side", "label": "带偏好表态", "instruction": "直接站在自己偏好的那一边给个明确看法，用熟人口吻自然表达，不两头端水。" },
+    { "id": "tangent", "label": "顺势联想", "instruction": "从对方提到的某个具体物件或细节自然联想到一件生活小事，顺口带出来。" },
+    { "id": "no_meme", "label": "不接梗直聊", "instruction": "跳过玩梗和人设表演，像普通熟人一样直接回应正题。" }
+  ],
+  "fallbackModel": null
+}

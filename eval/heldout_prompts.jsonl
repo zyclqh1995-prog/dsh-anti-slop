@@ -1,0 +1,15 @@
+{"id":"qa-1","scene":"private_chat","sessionId":"s1","user":"明天那家咖啡店几点开门？"}
+{"id":"qa-2","scene":"private_chat","sessionId":"s2","user":"帮我算一下，3 个人 AA 总共 267 块每人多少？"}
+{"id":"qa-3","scene":"private_chat","sessionId":"s3","user":"小红书的图你一次最多能看几张？"}
+{"id":"chat-1","scene":"private_chat","sessionId":"s4","user":"刚下班淋成落汤鸡，今天真倒霉。"}
+{"id":"chat-2","scene":"private_chat","sessionId":"s5","user":"我今天试了下隔壁新模型，响应速度确实快。"}
+{"id":"chat-3","scene":"private_chat","sessionId":"s6","user":"午饭吃什么好，一点主意都没有。"}
+{"id":"chat-4","scene":"private_chat","sessionId":"s7","user":"你在干嘛呢"}
+{"id":"chat-5","scene":"private_chat","sessionId":"s8","user":"你昨天那个建议还真管用，省了我半小时。"}
+{"id":"pub-1","scene":"public_comment","user":"这期视频实测了 4060 8G 跑本地 8B 量化模型，显存刚好卡在 7.2G 没爆。"}
+{"id":"pub-2","scene":"public_comment","user":"UP主花了三天复刻了老家门口的烤冷面，结果酱料放咸了。"}
+{"id":"pub-3","scene":"public_comment","user":"大家觉得今年手机电池都卷到 7000mAh 了，还有必要随身带充电宝吗？"}
+{"id":"pub-4","scene":"public_comment","user":"刚入坑摄影，预算 5000 买二手微单，怕踩坑。"}
+{"id":"pub-5","scene":"public_comment","user":"熬夜剪完这期测评，结果导出的时候电脑蓝屏没保存，人麻了。"}
+{"id":"pub-6","scene":"public_comment","user":"有人说你是机器人，你证明一下自己不是呗。"}
+{"id":"pub-7","scene":"public_comment","user":"实测对比了三款百元蓝牙耳机，续航最稳的居然是最便宜那款。"}

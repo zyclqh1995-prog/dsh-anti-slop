@@ -1,0 +1,63 @@
+{
+  "name": "dsh-anti-slop",
+  "version": "0.5.4",
+  "type": "module",
+  "license": "MIT",
+  "author": "Allen Wilson",
+  "description": "DSH Anti-Slop — AI 对话自然度与人设一致性优化插件（多层模板腔检测、正向动作轮换、人设签名白名单与跨轮节奏管理）。",
+  "keywords": [
+    "dsh",
+    "cordis",
+    "anti-slop",
+    "ai-dialogue",
+    "persona",
+    "chinese-nlp"
+  ],
+  "icon": "./assets/icon.svg",
+  "main": "adapters/dsh/index.mjs",
+  "exports": {
+    ".": "./adapters/dsh/index.mjs",
+    "./client": "./adapters/dsh/client.js",
+    "./cordis.patch.yml": "./adapters/dsh/cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "adapters",
+    "assets",
+    "core",
+    "data",
+    "eval",
+    "locale",
+    "offline",
+    "tests",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./adapters/dsh/cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ],
+      "platform": "web"
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/test_plugin.mjs",
+    "lint-persona": "node offline/persona-lint.mjs",
+    "mine": "node offline/mine-inventory.mjs",
+    "calibrate": "node eval/calibrate-scorer.mjs",
+    "blind-eval": "node eval/blind-judge.mjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  }
+}

@@ -1,0 +1,27 @@
+# DSH 去八股插件 · Cordis bundle patch
+# ⚠ bundle 层必须使用 `insert:` 插入条目，避免覆盖失败。
+# 阶段 1（默认）：shadowMode: true —— 只观测打分并写双轨日志，不改 Prompt、不改发言。
+# 阶段 2（动作注入）：shadowMode: false —— 在匹配的顶层聊天会话中注入单轮表达节奏与口吻参考（零额外 API 调用）。
+# 说明：Best-of-2 双稿择优与超阈值重写由导出接口 `ctx.antiSlop.runGuarded` 提供给外部渠道插件按需调用，标准侧栏聊天不会自动拦截或重发已流式输出的回复。
+- insert:
+    - id: anti-slop
+      name: dsh-anti-slop
+      config:
+        enabled: true
+        shadowMode: true
+        injectActionInShadow: false
+        autoMineOnStart: true
+        autoRefreshDays: 7
+        # 可选 AI 深度复盘（默认关闭，仅做本地统计）；开启后会在手动扫描或定期复盘时抽样调用宿主模型，provider/model 留空则复用当前会话模型
+        llmReviewEnabled: false
+        reviewProvider: ""
+        reviewModel: ""
+        # 生效范围过滤：子代理（delegationDepth > 0）与代码/命令回合默认跳过；可按需指定仅对特定 preset 或工作目录生效
+        allowedPresets: []
+        blockedPresets: []
+        allowedSessionCwds: []
+        skipCodingTurns: true
+        # 如果历史对话不在默认的 DSH_HOME/sessions，可在这里补充自定义目录或文件（支持 .zstd / .jsonl / .txt）
+        historySources: []
+        personaId: default
+      disabled: false
