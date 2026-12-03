@@ -1,0 +1,29 @@
+
+# Dependencies
+node_modules/
+
+# Runtime logs, local profiles, and personal data
+logs/
+*.log
+*.jsonl.zstd
+*.zstd
+.dsh/
+raw_outputs.jsonl
+shadow_audit.jsonl
+window_state.json
+ui-settings.json
+llm-review.json
+我的口吻参考.md
+候选好回复.md
+
+# Packaging & temporary files
+*.zip
+*.tgz
+*.tmp
+.DS_Store
+Thumbs.db
+.env
+.env.*
+
+# Internal handoff notes
+HANDOFF.md
