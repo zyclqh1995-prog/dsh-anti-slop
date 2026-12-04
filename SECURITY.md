@@ -1,12 +1,13 @@
-# Security & Privacy Policy
+# Security
 
-## Privacy Model
-- **Local-First by Default**: All local scoring (`core/local-scorer.mjs`), sliding-window rotation (`core/action-window.mjs`), persona linting (`offline/persona-lint.mjs`), and historical frequency mining (`offline/mine-inventory.mjs`) run 100% locally on your machine with zero network calls.
-- **Opt-In AI Deep Review**: The optional AI deep review feature (`offline/llm-reviewer.mjs`) is **disabled by default** (`llmReviewEnabled: false`). Only when you explicitly enable it in Settings will the plugin sample up to 32 recent casual turns (capped at ~5,500 characters, excluding technical/code turns) and send them through your configured DSH host model (`ctx.llm`).
-- **Local Web Bridge Hardening**: The Settings API endpoints (`/api/dsh-anti-slop/status` and `/api/dsh-anti-slop/mutate`) reject non-loopback requests, enforce cross-site request checks, and redact dialogue snippets unless called with the trusted UI header.
+## What leaves your machine
 
-## Reporting a Vulnerability
-If you discover a security or privacy issue (such as unintended data leakage, cross-origin bypass, or ReDoS in scoring regexes):
-1. Please avoid posting exploit details in public issues before a fix is available.
-2. Open a private GitHub Security Advisory on the repository (or contact the maintainer directly via GitHub).
-3. Include reproduction steps, affected version, and suggested impact/fix if known.
+By default, nothing. Scoring, action rotation, persona linting and history mining all run locally.
+
+The optional AI review is off unless you turn it on in Settings. When enabled, it sends up to 32 recent casual turns (about 5,500 characters max, code/technical turns filtered out) through the model you configured in DSH (`ctx.llm`).
+
+The settings endpoints (`/api/dsh-anti-slop/status`, `/api/dsh-anti-slop/mutate`) only accept loopback requests, reject cross-site requests, and leave out dialogue snippets unless the request comes from the settings page.
+
+## Reporting
+
+If you find a leak, a way around the origin checks, a ReDoS in one of the regexes, or anything similar, please open a private GitHub Security Advisory rather than a public issue. Steps to reproduce and the version you're on help a lot.

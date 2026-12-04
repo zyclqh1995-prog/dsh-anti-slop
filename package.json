@@ -1,10 +1,10 @@
 {
   "name": "dsh-anti-slop",
-  "version": "0.5.4",
+  "version": "0.5.9",
   "type": "module",
   "license": "MIT",
   "author": "Allen Wilson",
-  "description": "DSH Anti-Slop — AI 对话自然度与人设一致性优化插件（多层模板腔检测、正向动作轮换、人设签名白名单与跨轮节奏管理）。",
+  "description": "给 DSH 用的去八股插件，让 DeepSeek 聊天少点模板腔",
   "keywords": [
     "dsh",
     "cordis",

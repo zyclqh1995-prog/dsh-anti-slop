@@ -1,0 +1,41 @@
+{
+  "scenes": {
+    "group_tool": {
+      "enabled": false,
+      "mode": "bypass"
+    },
+    "public_comment": {
+      "enabled": true,
+      "mode": "best_of_2",
+      "temperatures": [0.7, 0.95],
+      "windowSize": 12,
+      "slopThreshold": 3.5,
+      "stripMarkdownInChat": true,
+      "allowRegenerate": true
+    },
+    "private_chat": {
+      "enabled": true,
+      "mode": "single",
+      "temperatures": [0.8],
+      "windowSize": 3,
+      "slopThreshold": 4.0,
+      "stripMarkdownInChat": true,
+      "allowRegenerate": true
+    }
+  },
+  "actionPool": [
+    { "id": "detail", "label": "接细节", "instruction": "直接抓住对方话里最具体的一个细节顺着往下聊，跳过开场表态和总结。" },
+    { "id": "question", "label": "随口反问", "instruction": "针对内容里最有意思或最可疑的一点随口问一句，点到为止。" },
+    { "id": "roast", "label": "轻吐槽", "instruction": "用熟人聊天的口吻轻轻吐槽其中一个具体槽点，不讲大道理。" },
+    { "id": "add_info", "label": "补信息", "instruction": "直接补一个跟当前话题相关的小事实、经历或具体看法，直奔正文。" },
+    { "id": "short_direct", "label": "自然短答", "instruction": "紧扣对方说的具体事简短直接回应，跳过开场评价对方这句话，不端架子。" },
+    { "id": "natural_stop", "label": "自然落句不追问", "instruction": "说完自己的真实反应或想法就自然收住，用陈述句结束，不在最后抛问题采访对方。" },
+    { "id": "picky_focus", "label": "挑食接话", "instruction": "对方说了好几件事时，只挑最勾起你兴趣的那一件直接回应，其余自然略过。" },
+    { "id": "take_a_side", "label": "带偏好表态", "instruction": "直接站在自己偏好的那一边给个实在看法，用熟人口吻自然表达，不两头端水。" },
+    { "id": "casual_hedge", "label": "带留白直聊", "instruction": "直接聊正题，拿不准的地方自然带一点留白（像“好像 / 感觉 / 估摸着”），别句句像在下判决书。" },
+    { "id": "pull_in", "label": "拉近共鸣", "instruction": "顺着对方的具体经历接一句自己的直觉或共同感受（自然带出“我也 / 反正”），直接进内容本身。" },
+    { "id": "tangent", "label": "顺势联想", "instruction": "从对方提到的某个具体物件或细节自然联想到一件生活小事，顺口带出来。" },
+    { "id": "no_meme", "label": "不接梗直聊", "instruction": "跳过玩梗、开场认领和人设表演，像普通熟人一样直接回应正题。" }
+  ],
+  "fallbackModel": null
+}

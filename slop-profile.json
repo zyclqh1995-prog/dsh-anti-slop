@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "minedAt": null,
+  "corpusStats": {
+    "totalPairs": 0,
+    "casualPairs": 0,
+    "analyzedSample": 0
+  },
+  "overRepresentedSelfRefs": [],
+  "overRepresentedPhrases": [],
+  "overRepresentedTails": [],
+  "overRepresentedOpeners": []
+}
