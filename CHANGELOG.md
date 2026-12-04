@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0 - 2026-12-04
+
+- Unified release layout under `adapters/dsh/` and `core/text.mjs`, verified with `pnpm pack` and clean-unzip tests.
+- Updated the built-in clean persona template to the 6-section single-paragraph chat structure.
+
 ## 0.5.9 - 2026-12-04
 
 - Cleaned up comments and docs across the codebase.
